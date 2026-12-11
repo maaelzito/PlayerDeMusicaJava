@@ -1,8 +1,10 @@
-public class Fila{
+package player.estruturas;
+
+public class Fila <T>{
     //criando no
-    private static class No<T>{
+    private class No{
         T valor;
-        No<T> proximo;
+        No proximo;
 
         No (T valor){
             this.valor = valor;
@@ -10,8 +12,8 @@ public class Fila{
 
     }
 //variaveis fila
-private No<T> inicio;
-private No<T> fim;
+private No inicio;
+private No fim;
 private int tamanho;
 
     //construtor 
@@ -52,7 +54,7 @@ private int tamanho;
             System.out.println("A fila esta vazia");
         }
         else {
-            No<T> atual = inicio;
+            No atual = inicio;
             while (atual != null){
                 System.out.print(atual.valor + " ");
                 atual = atual.proximo;
@@ -64,7 +66,7 @@ private int tamanho;
  //metodos para editar a fila   
 
     public void adicionar(T valor){
-        No<T> novoNo = new No<>(valor);
+        No novoNo = new No(valor);
         if(estavazia()){
             inicio = novoNo;
             fim = novoNo;

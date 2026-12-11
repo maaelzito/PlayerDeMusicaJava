@@ -1,5 +1,7 @@
-package src.main.java.player.estruturas;
+package player.estruturas;
 
-public class EstruturaVaziaException {
-    
+public class EstruturaVaziaException extends RuntimeException {
+    public EstruturaVaziaException(String mensagem){
+        super(mensagem);
+    }
 }

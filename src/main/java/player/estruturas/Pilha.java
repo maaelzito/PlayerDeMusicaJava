@@ -1,3 +1,5 @@
+package player.estruturas;
+
 //Quero deixar claro que esta é uma PILHA ENCADEADA, então não é necessário implementar o método de redimensionamento, pois a pilha não tem um tamanho fixo e funciona através de nós encadeados, ao invés de um array.
 public class Pilha <E> {
     //Nó da pilha, que contém o elemento e a referência para o próximo nó:
