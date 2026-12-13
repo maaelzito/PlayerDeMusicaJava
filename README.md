@@ -105,8 +105,8 @@ O grupo utilizou ferramentas de IA generativa (Claude) como apoio durante o proj
 - agilizar a construção inicial do repositório (estrutura de pastas e configuração do projeto)
 - corrigir erros de código sem precisar consultar a documentação a cada dúvida
 - otimizar trechos de código já escritos
-- discutir a divisão das estruturas de dados (onde usar lista, pilha e fila);
-- organizar a estrutura do README e do relatório técnico;
-- sugerir o formato do arquivo `dados/exemplo.csv`.
+- discutir a divisão das estruturas de dados (onde usar lista, pilha e fila)
+- organizar a estrutura do README e do relatório técnico
+- sugerir o formato do arquivo `dados/exemplo.csv`
 
 A implementação das estruturas de dados, das classes e dos testes foi feita e revisada pelos integrantes do grupo, que são capazes de explicar e justificar todo o código entregue.
