@@ -108,7 +108,7 @@ Bohemian Rhapsody;Queen;A Night at the Opera;354
 **Observações:**
 
 - A prévia do GitHub mostra o aviso "No commas found" porque ela espera vírgula como separador. O arquivo está correto.
-- O programa **não carrega o CSV automaticamente**. Para usar as músicas de exemplo, cadastre-as pela opção 1 do menu.
+- O programa **carrega** dados/exemplo.csv ao iniciar; linhas inválidas são ignoradas com aviso.
 
 ## Roteiro Rápido de Uso
 
