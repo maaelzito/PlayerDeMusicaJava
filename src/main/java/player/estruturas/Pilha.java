@@ -33,7 +33,10 @@ public class Pilha <T> {
     }
 
     public T top(){
-        return topo.elemento;
+       if(isEmpty()){
+          throw new EstruturaVaziaException("A pilha está vazia");
+       }
+       return topo.elemento;
     }
 
     public int tamanho(){
