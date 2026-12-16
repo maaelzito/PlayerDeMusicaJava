@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-public class FilaTeste {
+public class FilaTest {
     private Fila<Integer> fila;
 
     @BeforeEach
@@ -45,7 +45,7 @@ public class FilaTeste {
     void dequeueFilaVazia(){
         EstruturaVaziaException exception = assertThrows(EstruturaVaziaException.class, () -> fila.dequeue());
 
-        assertEquals("A fila está vazia, nao foi possivel remover um elemento", exception.getMessage());
+        assertEquals("A fila esta vazia, nao foi possivel remover um elemento", exception.getMessage());
     }
 
     @Test
