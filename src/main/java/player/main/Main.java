@@ -3,6 +3,7 @@ package player.main;
 import java.util.Scanner;
 import player.modelo.Musica;
 import player.servico.PlayerService;
+import player.servico.CarregadorCsv;
 import player.servico.Menu;
 
 public class Main {
@@ -10,6 +11,10 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         PlayerService player = new PlayerService();
         Menu menu = new Menu(scanner);
+
+        // Carga inicial: lê o CSV de exemplo antes de abrir o menu
+        System.out.println(CarregadorCsv.carregar("dados/exemplo.csv", player));
+        System.out.println();
 
         // Mostra no topo do menu qual música está tocando no momento
         menu.definirCabecalhoStatus(() -> {
@@ -30,7 +35,7 @@ public class Main {
             String album = scanner.nextLine();
             int duracao = lerInteiro(scanner, "Duração (em segundos): ");
 
-            Musica nova = new Musica(titulo, album, artista, duracao);
+            Musica nova = new Musica(titulo, artista, album, duracao);
             player.adicionarMusica(nova);
             System.out.println("Música adicionada com sucesso!");
         });
